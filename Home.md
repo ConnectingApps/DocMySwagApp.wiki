@@ -10,7 +10,7 @@ This wiki is an addition to our README. It is written to be used by software dev
 
 [Document Generation](#documentgeneration)
 
-[Automated testing](#automated-testing)
+[Automated Testing](#automated-testing)
 
 ## ApiModel
 The api model is a project to describe and create the logical model. The description is done by **SwaggerModel** and the creation based on the XML root element is done by **SwaggerXmlReader**. Moreover, it contains the **IDocumentGenerator**. This interface needs to be used to let a class inherit from by all projects that create a document in a certain format.
@@ -26,5 +26,6 @@ This project is responsible for creating an html document based on the **ApiMode
 ## SharedTestCode
 Useful boilerplate code for testing projects. This is a shared project so not compiled itself.
 
+# Document Generation
 
-
+# Automated Testing
