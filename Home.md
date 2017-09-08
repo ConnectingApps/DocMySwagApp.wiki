@@ -8,7 +8,7 @@ This wiki is an addition to our README. It is written to be used by software dev
   - [HtmlGeneration](#htmlgeneration)
   - [SharedTestCode](#sharedtestcode)
 
-[Document Generation](#documentgeneration)
+[Document Generation](#document-generation)
 
 [Automated Testing](#automated-testing)
 
@@ -27,5 +27,12 @@ This project is responsible for creating an html document based on the **ApiMode
 Useful boilerplate code for testing projects. This is a shared project so not compiled itself.
 
 # Document Generation
+This is what happens when the commandline arguments come in:
+1. They are processed inside the DocMySwagApp project
+2. If ok, the ApiModel class creates a model.
+3. The availability of objects based on classes that inherit from **IDocumentGenerator **is checked.
+4. The right document generator is chosen to generate a document.
+5. A document is generated based on the right document generator.
 
 # Automated Testing
+All automated testing is done by Xunit. To contribute to this solution, your project needs to have XUnit test coverage.
